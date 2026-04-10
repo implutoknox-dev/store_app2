@@ -86,4 +86,4 @@ test:
 #
 production:
   <<: *default
-  url: <%= ENV['postgresql://store_app_db_bg2v_user:cwyyszBOCNuXGczqN1wpzoP30NsgxWrA@dpg-d7cd38v7f7vs739h76fg-a.frankfurt-postgres.render.com/store_app_db_bg2v'] %>
+  url: <%= ENV['DATABASE_URL'] %>
